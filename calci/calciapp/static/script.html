@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Aura Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-glow"></div>
+
+    <div class="main-container">
+
+        <div class="calculator">
+
+            <div class="top">
+                <div>
+                    <h2>NEON AURA</h2>
+                    <p>SMART CALCULATOR</p>
+                </div>
+
+                <button class="theme-btn" onclick="toggleTheme()">☼</button>
+            </div>
+
+            <div class="screen">
+                <div id="expression">Ready to calculate</div>
+                <input type="text" id="display"
+                       placeholder="0" readonly>
+            </div>
+
+            <div class="button-grid">
+
+                <button class="special" onclick="clearDisplay()">AC</button>
+                <button class="special" onclick="deleteLast()">DEL</button>
+                <button class="special" onclick="appendValue('%')">%</button>
+                <button class="operator" onclick="appendValue('/')">÷</button>
+
+                <button onclick="appendValue('7')">7</button>
+                <button onclick="appendValue('8')">8</button>
+                <button onclick="appendValue('9')">9</button>
+                <button class="operator" onclick="appendValue('*')">×</button>
+
+                <button onclick="appendValue('4')">4</button>
+                <button onclick="appendValue('5')">5</button>
+                <button onclick="appendValue('6')">6</button>
+                <button class="operator" onclick="appendValue('-')">−</button>
+
+                <button onclick="appendValue('1')">1</button>
+                <button onclick="appendValue('2')">2</button>
+                <button onclick="appendValue('3')">3</button>
+                <button class="operator" onclick="appendValue('+')">+</button>
+
+                <button class="special" onclick="appendValue('(')">(</button>
+                <button onclick="appendValue('0')">0</button>
+                <button onclick="appendValue('.')">.</button>
+                <button class="special" onclick="appendValue(')')">)</button>
+
+                <button class="equal" onclick="calculate()">=</button>
+
+            </div>
+
+            <div class="bottom-text">
+                <span>✦ POWERED BY JAVASCRIPT</span>
+                <span>VERSION 1.0</span>
+            </div>
+
+        </div>
+
+        <div class="history-box">
+            <h3>◷ History</h3>
+            <p class="history-subtitle">Your recent calculations</p>
+
+            <div id="history">
+                <p class="empty-history">No calculations yet</p>
+            </div>
+
+            <button class="clear-history" onclick="clearHistory()">
+                Clear History
+            </button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
