@@ -128,7 +128,8 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 ~~~
 
 ## OUTPUT
-![alt text](<Screenshot 2026-12-03 211628.png>)
+<img width="1907" height="1082" alt="image" src="https://github.com/user-attachments/assets/4ab5f250-5691-4b9f-9db5-9369ad45b1e3" />
+
 
 ## RESULT
 
